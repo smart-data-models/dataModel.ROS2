@@ -1,52 +1,171 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    sensor_msgs_batteryState: 
-      $ref: "https://smart-data-models.github.io/dataModel.ROS2/sensor_msgs_batteryState/model.yaml#/sensor_msgs_batteryState"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ROS2/sensor_msgs_batteryState/swagger.yaml
 info:
-  description:  |
-    Represents the state of a battery, including voltage, current, charge, capacity, and health status
   title: sensor_msgs_batteryState
-  version: "0.0.1"
-openapi: "3.0.0"
-
+  description: Represents the state of a battery, including voltage, current, charge, capacity, and health status
+  version: 0.0.1
+externalDocs:
+  description: sensor_msgs_batteryState data model
+  url: https://github.com/smart-data-models/dataModel.ROS2/tree/master/sensor_msgs_batteryState
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
 paths:
   /ngsi-ld/v1/entities:
     get:
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
+      operationId: getsensor_msgs_batteryStateEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
       parameters:
-        -
-          in: query
-          name: type
-          required: true
-          schema:
-            enum:
-              - sensor_msgs_batteryState
-            type: string
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - sensor_msgs_batteryState
       responses:
-        ? "200"
-        :
+        '200':
+          description: OK
           content:
             application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/sensor_msgs_batteryState'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
               examples:
                 keyvalues:
-                  summary: "Key-Values Pairs"
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ROS2/sensor_msgs_batteryState/examples/example.jsonld'
                   value:
-                    -
-                      $ref: "https://smart-data-models.github.io/dataModel.ROS2/sensor_msgs_batteryState/examples/example.json"
+                  - id: urn:ngsi-ld:SensorMsgsBatteryState:001
+                    type: SensorMsgsBatteryState
+                    header:
+                      stamp:
+                        sec: 1701518400
+                        nanosec: 500000000
+                      frameId: battery_link
+                    voltage: 12.6
+                    temperature: 25.5
+                    current: -2.5
+                    charge: 8.5
+                    capacity: 10.0
+                    designCapacity: 10.0
+                    percentage: 0.85
+                    powerSupplyStatus: 2
+                    powerSupplyHealth: 1
+                    powerSupplyTechnology: 3
+                    present: true
+                    cellVoltage:
+                    - 4.2
+                    - 4.2
+                    - 4.2
+                    cellTemperature:
+                    - 25.0
+                    - 25.5
+                    - 26.0
+                    batteryLocation: robot_base
+                    serialNumber: BAT123456789
+                    dateCreated: '2025-12-02T10:00:00Z'
+                    dateModified: '2025-12-02T10:00:00Z'
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/data-models/master/context.jsonld
                 normalized:
-                  summary: "Normalized NGSI-LD"
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ROS2/sensor_msgs_batteryState/examples/example-normalized.jsonld'
                   value:
-                    -
-                      $ref: "https://smart-data-models.github.io/dataModel.ROS2/sensor_msgs_batteryState/examples/example-normalized.jsonld"
-          description: OK
-      tags:
-        - ngsi-ld
-tags:
-  -
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+                  - id: urn:ngsi-ld:SensorMsgsBatteryState:001
+                    type: SensorMsgsBatteryState
+                    header:
+                      type: Property
+                      value:
+                        stamp:
+                          sec: 1701518400
+                          nanosec: 500000000
+                        frameId: battery_link
+                    voltage:
+                      type: Property
+                      value: 12.6
+                      unitCode: VLT
+                    temperature:
+                      type: Property
+                      value: 25.5
+                      unitCode: CEL
+                    current:
+                      type: Property
+                      value: -2.5
+                      unitCode: AMP
+                    charge:
+                      type: Property
+                      value: 8.5
+                      unitCode: AMH
+                    capacity:
+                      type: Property
+                      value: 10.0
+                      unitCode: AMH
+                    designCapacity:
+                      type: Property
+                      value: 10.0
+                      unitCode: AMH
+                    percentage:
+                      type: Property
+                      value: 0.85
+                    powerSupplyStatus:
+                      type: Property
+                      value: 2
+                    powerSupplyHealth:
+                      type: Property
+                      value: 1
+                    powerSupplyTechnology:
+                      type: Property
+                      value: 3
+                    present:
+                      type: Property
+                      value: true
+                    cellVoltage:
+                      type: Property
+                      value:
+                      - 4.2
+                      - 4.2
+                      - 4.2
+                      unitCode: VLT
+                    cellTemperature:
+                      type: Property
+                      value:
+                      - 25.0
+                      - 25.5
+                      - 26.0
+                      unitCode: CEL
+                    batteryLocation:
+                      type: Property
+                      value: robot_base
+                    serialNumber:
+                      type: Property
+                      value: BAT123456789
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2025-12-02T10:00:00Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2025-12-02T10:00:00Z'
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/data-models/master/context.jsonld
+components:
+  schemas:
+    sensor_msgs_batteryState:
+      $ref: https://smart-data-models.github.io/dataModel.ROS2/sensor_msgs_batteryState/model.yaml#/sensor_msgs_batteryState

@@ -7,7 +7,7 @@ Version: 0.0.1
 A representation of pose in free space, composed of position and orientation
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.ROS2/geometry_msgs_pose/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.ROS2/geometry_msgs_pose/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.ROS2/blob/master/geometry_msgs_pose/doc/spec.md)
 
