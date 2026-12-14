@@ -7,7 +7,7 @@ Version: 0.0.1
 Represents an estimate of a position and velocity in free space
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.ROS2/nav_msgs_odometry/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.ROS2/nav_msgs_odometry/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.ROS2/blob/master/nav_msgs_odometry/doc/spec.md)
 
